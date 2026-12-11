@@ -47,4 +47,4 @@ I build ML pipelines, AI-powered web applications, and data-driven tools — fro
 
 - <img src="https://api.iconify.design/mdi/chess-knight.svg?color=%2358a6ff" width="15" height="15" alt="Chess" /> Chess (~1600) :))))
 - <img src="https://api.iconify.design/simple-icons/archlinux.svg?color=%231793d1" width="15" height="15" alt="Arch Linux" /> Daily-driving Arch Linux + Hyprland & running local LLMs with Ollama
-- <img src="https://api.iconify.design/lucide/book-open.svg?color=%2358a6ff" width="15" height="15" alt="Literature" /> Classic literature (Dostoevsky, Oscar Wilde), football & basketball
+- <img src="https://api.iconify.design/lucide/book-open.svg?color=%2358a6ff" width="15" height="15" alt="Literature" /> Classic literature (Dostoevsky, Oscar Wilde)
